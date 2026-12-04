@@ -11,17 +11,17 @@ I work on multilingual language models. My research asks which languages are wor
 
 ## Research
 
-### Typological Proximity Over Script Overlap
+### Typological Proximity Over Script Overlap: Cross-Lingual Transfer in Continual Pre-Training of Multilingual Large Language Models {#typological-proximity-over-script-overlap}
 
-Hindi and Urdu are closely related but use different scripts. Persian and Urdu share many written characters. Which relationship matters more when adapting a language model to Urdu? I’m a co-first author on a study that continued pretraining of Mistral NeMo 12B on over two billion tokens across source languages. We then fine-tuned and evaluated the models in Urdu, and also studied Persian as a target language.
+_Co-first author · Submitted to ARR in October 2026. Decision pending._
 
-On Urdu MGSM, a maths reasoning benchmark, the model trained first on Hindi averaged 44.0% accuracy across four seeds. Models trained first on Persian and Arabic averaged 41.4% and 40.0%, respectively.
+Hindi and Urdu are closely related but use different scripts. Persian and Urdu share many written characters. Which relationship matters more when adapting a language model to Urdu? We continued pretraining Mistral NeMo 12B on over two billion tokens across source languages. We then fine-tuned and evaluated the models in Urdu, and also studied Persian as a target language.
 
-Authors: Nicholas Ting Tze Ming, Lee Jun Yang, Jiale Wang, Ze Yu Zhang, and Gee Wah Ng.
+### QMAVIS: Long Video-Audio Understanding using Fusion of Large Multimodal Models {#qmavis}
 
-### QMAVIS
+_Co-author · FUSION 2025_
 
-I co-authored *QMAVIS: Long Video-Audio Understanding using Fusion of Large Multimodal Models* (FUSION 2025). The system combines visual, audio, and speech signals to understand long videos. [Read the paper on arXiv](https://arxiv.org/abs/2601.06573).
+The system combines visual, audio, and speech signals to understand long videos. [Read the paper on arXiv](https://arxiv.org/abs/2601.06573).
 
 ## Experience
 
@@ -29,10 +29,11 @@ I co-authored *QMAVIS: Long Video-Audio Understanding using Fusion of Large Mult
 
 Q Team · January–September 2025 and January–July 2026 (part-time in 2026)
 
-- **Phoenix LLM.** Worked on continued pretraining, supervised fine-tuning, and direct preference optimization for Mistral models. Used PyTorch FSDP and LoRA to train on NVIDIA H100 clusters, and built synthetic data generation and curation pipelines on AWS SageMaker for supervised fine-tuning.
-- **HTLlama.** Worked on adapting the 8B and 70B versions of Llama 3.1 with roughly 600,000 question–answer pairs generated with GPT-4o.
-- **Vision-language evaluation.** Designed evaluations for temporal and spatial reasoning with VideoMME, Perception Test, and EgoSchema.
-- **Mobile multimodal assistant.** Built a Flutter prototype that let users speak to a vision-language model and hear its reply. It combined MiniCPM-o, Whisper speech recognition, voice activity detection, and a FastAPI backend.
+- Worked on continued pretraining, supervised fine-tuning, and direct preference optimization for Mistral models. Used PyTorch FSDP and LoRA to train on NVIDIA H100 clusters,
+
+- Built synthetic data generation and curation pipelines on AWS SageMaker for supervised fine-tuning.
+
+- Led and co-authored research papers on topics relating to Multilingual LLMs and VLMs.
 
 ### Undergraduate Researcher · NTU Cyber Security Research Center (CYSREN)
 
@@ -41,14 +42,6 @@ Final-year project · September 2025–May 2026
 I built a multi-agent application that turns stakeholder conversations into software requirements specifications. It used FastAPI, React, LangGraph, LangChain, PostgreSQL, and Firebase, with human review built into the workflow for refining requirements.
 
 I evaluated the generated specifications against a human-written baseline across five dimensions using an LLM as the evaluator. The generated specifications scored higher for completeness and traceability.
-
-## Projects
-
-### Résumé Question Answering
-
-May–June 2024
-
-I built a retrieval-augmented generation system for answering questions about résumés using Gemini, LangChain, and PyTorch. The pipeline ingested and chunked documents, retrieved relevant passages with embeddings, and added those passages to the model’s context.
 
 ## Education
 
